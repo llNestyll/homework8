@@ -2,14 +2,70 @@
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Hello and welcome!");
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
+        System.out.println("");
+        int[] weight = new int[]{1, 2, 3};
+        double[] lent = {1.57, 7.654, 9.986};
+        char[] thirh = {'E', 'C', 'D'};
+        /// №2
+        for (int i = 0; i < weight.length; i++) {
+            System.out.print(weight[i]);
+            if (i < weight.length - 1) {
+                System.out.print(",");
+            }
+        }
+        System.out.println("");
+        System.out.println();
+        for (int i = 0; i < lent.length; i++) {
+            System.out.print(lent[i]);
+            if (i < lent.length - 1) {
+                System.out.print(",");
+            }
+        }
+        System.out.println("");
+        System.out.println();
+        for (int i = 0; i < thirh.length; i++) {
+            System.out.print(thirh[i]);
+            if (i < thirh.length - 1) {
+                System.out.print(",");
+            }
+        }
+        System.out.println("");
+        System.out.println("");
+        /// №3
+        for (int i = weight.length - 1; i >= 0; i--) {
+            System.out.print(weight[i]);
+            if (i != 0)
+                System.out.print(",");
+        }
+
+        System.out.println("");
+        System.out.println();
+        for (int i = lent.length - 1; i >= 0; i--) {
+            System.out.print(lent[i]);
+            if (i != 0)
+                System.out.print(",");
+        }
+
+        System.out.println("");
+        System.out.println();
+        for (int i = thirh.length - 1; i >= 0; i--) {
+            System.out.print(thirh[i]);
+            if (i != 0)
+                System.out.print(",");
+        }
+
+        /// 4
+        System.out.println("");
+        System.out.println("");
+        for (int q = 0; q < weight.length; q++) {
+            weight[q] = q + 1;
+            if (q % 2 != 0) {
+                System.out.print(weight[q]);
+            } else {
+                System.out.print(weight[q] + 1);
+            }
+            if (q < weight.length - 1) System.out.print(",");
         }
     }
 }
