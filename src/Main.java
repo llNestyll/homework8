@@ -11,7 +11,7 @@ public class Main {
         for (int i = 0; i < weight.length; i++) {
             System.out.print(weight[i]);
             if (i < weight.length - 1) {
-                System.out.print(", ");
+                System.out.print(",");
             }
         }
         System.out.println("");
@@ -26,8 +26,7 @@ public class Main {
         System.out.println();
         for (int i = 0; i < thirh.length; i++) {
             System.out.print(thirh[i]);
-            if (i < thirh.length - 1) ;
-            {
+            if (i < thirh.length - 1) {
                 System.out.print(",");
             }
         }
@@ -36,36 +35,37 @@ public class Main {
         /// №3
         for (int i = weight.length - 1; i >= 0; i--) {
             System.out.print(weight[i]);
-            {
-                System.out.print(", ");
-            }
+            if (i != 0)
+                System.out.print(",");
         }
+
         System.out.println("");
         System.out.println();
         for (int i = lent.length - 1; i >= 0; i--) {
             System.out.print(lent[i]);
-            System.out.print(",");
+            if (i != 0)
+                System.out.print(",");
         }
 
         System.out.println("");
         System.out.println();
         for (int i = thirh.length - 1; i >= 0; i--) {
             System.out.print(thirh[i]);
-            {
+            if (i != 0)
                 System.out.print(",");
-            }
         }
 
         /// 4
         System.out.println("");
         System.out.println("");
         for (int q = 0; q < weight.length; q++) {
-            weight[q] =  q +1;
+            weight[q] = q + 1;
             if (q % 2 != 0) {
-                System.out.println(weight[q]);
+                System.out.print(weight[q]);
             } else {
-                System.out.println(weight[q]+1);
+                System.out.print(weight[q] + 1);
             }
+            if (q < weight.length - 1) System.out.print(",");
         }
     }
 }
